@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/pergamino/acts",
+ "path": "argentina/buenos-aires/pergamino/acts",
+ "acts": 151,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Pergamino (SIBOM)",
+ "name": "Pergamino",
+ "code": "AR-B-PERGAMINO",
+ "language": "es",
+ "coverage": "151 acts, 151 dated versions from 2023-12-31 to 2026-10-25; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2023-12-31",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Pergamino (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
